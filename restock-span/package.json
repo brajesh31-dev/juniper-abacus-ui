@@ -1,0 +1,21 @@
+{
+  "name": "@brajesh31-dev/juniper-abacus-ui-restock-span",
+  "version": "1.0.0",
+  "description": "Estimate two dates; weekday mode skips weekends, not holidays.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "exports": {
+    ".": "./restock-span.js"
+  },
+  "files": [
+    "restock-span.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/juniper-abacus-ui.git",
+    "directory": "restock-span"
+  }
+}
