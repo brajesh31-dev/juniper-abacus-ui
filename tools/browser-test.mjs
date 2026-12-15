@@ -77,6 +77,19 @@ try{
     assert.equal(await el.evaluate(e=>e.value.earliest),'2026-12-20');
    }
   }
+  await page.goto(origin+'/examples/work-order/');
+  const record=page.locator('#order');
+  const units=page.locator('juniper-tier-quote').getByLabel('Units');
+  assert.match(await record.textContent(),/Reporting 5, production 3, reserve 4.*\$300\.00.*2026-12-22 to 2026-12-25/);
+  await units.fill('31');
+  assert.match(await record.textContent(),/Reporting 5, production 3, reserve 4.*\$231\.25.*2026-12-22 to 2026-12-25/);
+  await units.fill('-1');
+  assert.match(await record.textContent(),/\$231\.25/);
+  await page.evaluate(()=>{window.orderEvents=0;document.addEventListener('juniper-change',()=>window.orderEvents++)});
+  await page.getByRole('button',{name:'Restore sample'}).click();
+  assert.match(await record.textContent(),/\$300\.00/);
+  assert.equal(await page.evaluate(()=>window.orderEvents),0);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   assert.deepEqual(faults,[]);await page.close();console.log(mobile?'390px touch drag + reduced motion: PASS':'1024px keyboard + animation + mouse cancellation: PASS');
  }
 }finally{await browser?.close();await new Promise(r=>server.close(r));}
