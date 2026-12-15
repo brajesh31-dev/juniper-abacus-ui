@@ -1,1 +1,5 @@
 See llms.txt.
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Marginal tiers and date rules](docs/LEDGER-MATH.md)
+- [Work order](examples/work-order/index.html)
