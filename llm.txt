@@ -1,4 +1,4 @@
-See llms.txt.
+See the maintained [reader index](llms.txt).
 
 - [Architecture](docs/ARCHITECTURE.md)
 - [Marginal tiers and date rules](docs/LEDGER-MATH.md)
