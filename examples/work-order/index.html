@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work order · Juniper Abacus UI</title><link rel="stylesheet" href="./order.css"><script type="module" src="./order.js"></script></head>
+<body><main>
+<header><a href="../../">Back to Juniper Abacus</a><p class="eyebrow">Juniper Abacus / Demonstration</p>
+<h1>Editorial work order</h1><p>Combine a piece allocation, a sample quote, and a restock window in one printable note. These three estimates stay independent.</p></header>
+<div class="tools">
+<section aria-labelledby="pieces"><h2 id="pieces">1. Allocate pieces</h2><juniper-piece-ledger></juniper-piece-ledger></section>
+<section aria-labelledby="quote"><h2 id="quote">2. Quote the print run</h2><juniper-tier-quote></juniper-tier-quote></section>
+<section aria-labelledby="delivery"><h2 id="delivery">3. Plan dates</h2><juniper-restock-span></juniper-restock-span></section>
+</div>
+<section aria-labelledby="record"><p class="eyebrow">Last accepted values</p><h2 id="record">4. Review the note</h2>
+<output id="order" role="status" aria-live="polite" aria-atomic="true">Preparing the work order…</output>
+<p>A canceled drag or an invalid edit does not replace accepted values. Dates omit weekends only when requested. No orders are placed and nothing is uploaded.</p>
+<div class="actions"><button type="button" id="reset">Restore sample</button><button type="button" id="print">Print planning note</button></div>
+</section></main></body></html>
