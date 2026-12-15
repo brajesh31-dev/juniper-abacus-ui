@@ -1,0 +1,21 @@
+{
+  "name": "@brajesh31-dev/juniper-abacus-ui-tier-quote",
+  "version": "1.0.0",
+  "description": "Apply the next price only to units above the breakpoint.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "exports": {
+    ".": "./tier-quote.js"
+  },
+  "files": [
+    "tier-quote.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/juniper-abacus-ui.git",
+    "directory": "tier-quote"
+  }
+}
