@@ -17,5 +17,8 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/juniper-abacus-ui.git",
     "directory": "piece-ledger"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }
