@@ -1,0 +1,21 @@
+{
+  "name": "@brajesh31-dev/juniper-abacus-ui-piece-ledger",
+  "version": "1.0.0",
+  "description": "Allocate twelve editorial pieces with desk minimums.",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "exports": {
+    ".": "./piece-ledger.js"
+  },
+  "files": [
+    "piece-ledger.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/juniper-abacus-ui.git",
+    "directory": "piece-ledger"
+  }
+}
